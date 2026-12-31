@@ -1,28 +1,8 @@
 # American Distribution Services (ADS)
 
-## Project Dashboard Images
+## Executive Overview
 
-<table>
-  <tr>
-    <td align="center">Executive Overview                                                    
-      <img width="100%"  alt="Executive Overview" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/docs/images/Executive_Overview.JPG">
-    </td>
-    <td align="center">Clients and Industries                
-      <img width="100%"  alt="Clients and Industries" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/docs/images/Clients_and_Industries.JPG">
-    </td>
-    <td align="center">Product Performance                     
-      <img width="100%"  alt="Products" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/docs/images/Products.JPG">
-    </td>
-  </tr>
-  <tr>
-    <td align="center">Facility Performance             
-      <img width="100%"  alt="Facility Performance" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/docs/images/Facilities.JPG">
-    </td>
-    <td align="center">Service Performance                  
-      <img width="100%"  alt="Service Performance" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/docs/images/Service_Performance.JPG">
-    </td>
-    <td align="center">Cost Analysis                  
-      <img width="100%"  alt="Cost Analysis" src="https://github.com/Tamati-Boyd/AmericanDistributionServices_CaseStudy/blob/main/docs/images/Costs.JPG">
-    </td>
-  </tr>
-</table>
+| ... | [Next (Clients and Industries)](https://github.com/TamatiBoyd/AmericanDistributionServices_CaseStudy/blob/main/Dashboard_Images/README2.md) |
+| :--- | ---: |
+
+<img width="100%"  alt="Executive Overview" src="https://github.com/TamatiBoyd/AmericanDistributionServices_CaseStudy/blob/main/docs/images/Executive_Overview.JPG">
